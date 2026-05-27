@@ -1,0 +1,51 @@
+seller_id,seller_name,seller_city,seller_state,seller_rating,years_on_platform
+SEL201,LivingSpace,Khammam,Telangana,4.8,1
+SEL202,ReadMore,Nagpur,Maharashtra,3.5,4
+SEL203,TrendSetters,Nizamabad,Telangana,3.3,5
+SEL204,FashionHub,Noida,Delhi,4.7,3
+SEL205,HealthPlus,Surat,Gujarat,3.6,3
+SEL206,GlowMart,Surat,Gujarat,3.8,3
+SEL207,CookMaster,Mangaluru,Karnataka,3.6,4
+SEL208,GadgetGalaxy,Vadodara,Gujarat,4.8,1
+SEL209,FurnitureFirst,Howrah,West Bengal,4.4,2
+SEL210,CookMaster,Chennai,Tamil Nadu,4.8,3
+SEL211,StyleVault,Jaipur,Rajasthan,4.1,3
+SEL212,FashionHub,Agra,Uttar Pradesh,4.0,5
+SEL213,GadgetGalaxy,Mysuru,Karnataka,3.2,6
+SEL214,BookNest,Agra,Uttar Pradesh,3.5,2
+SEL215,GadgetGalaxy,Varanasi,Uttar Pradesh,3.4,5
+SEL216,HealthPlus,Agra,Uttar Pradesh,3.3,6
+SEL217,FurnitureFirst,Gurgaon,Delhi,3.6,6
+SEL218,FurnitureFirst,Salem,Tamil Nadu,4.6,6
+SEL219,HomeComfort,Surat,Gujarat,4.1,6
+SEL220,WellnessHub,Kolkata,West Bengal,4.8,5
+SEL221,PlayZone #21,Durgapur,West Bengal,3.1,3
+SEL222,BookNest #22,Noida,Delhi,3.1,5
+SEL223,WellnessHub #23,Nagpur,Maharashtra,3.5,5
+SEL224,FashionHub #24,Kanpur,Uttar Pradesh,3.4,2
+SEL225,KitchenKing #25,Dwarka,Delhi,3.2,6
+SEL226,ReadMore #26,Noida,Delhi,3.6,3
+SEL227,GadgetGalaxy #27,Nizamabad,Telangana,3.8,3
+SEL228,SportsPeak #28,Salem,Tamil Nadu,4.2,4
+SEL229,LivingSpace #29,Madurai,Tamil Nadu,3.9,5
+SEL230,BookNest #30,Nizamabad,Telangana,4.7,3
+SEL231,ReadMore #31,Nizamabad,Telangana,4.6,3
+SEL232,GlowMart #32,Bathinda,Punjab,3.8,5
+SEL233,StyleVault #33,Kolkata,West Bengal,3.4,3
+SEL234,ActiveLife #34,Amritsar,Punjab,4.6,2
+SEL235,TrendSetters #35,Pune,Maharashtra,3.1,2
+SEL236,LivingSpace #36,Salem,Tamil Nadu,3.3,5
+SEL237,KitchenKing #37,Faridabad,Delhi,3.4,2
+SEL238,FurnitureFirst #38,Amritsar,Punjab,3.5,1
+SEL239,HealthPlus #39,Nizamabad,Telangana,3.6,5
+SEL240,CookMaster #40,Nagpur,Maharashtra,4.4,5
+SEL241,TrendSetters #41,Ludhiana,Punjab,4.5,1
+SEL242,LivingSpace #42,Trichy,Tamil Nadu,4.8,4
+SEL243,SportsPeak #43,Kota,Rajasthan,4.3,1
+SEL244,StyleVault #44,Coimbatore,Tamil Nadu,3.3,6
+SEL245,StyleVault #45,Coimbatore,Tamil Nadu,3.1,6
+SEL246,DigiStore #46,Vadodara,Gujarat,3.9,4
+SEL247,HealthPlus #47,Gandhinagar,Gujarat,3.9,1
+SEL248,FashionHub #48,Rajkot,Gujarat,4.9,3
+SEL249,HealthPlus #49,Patiala,Punjab,5.0,3
+SEL250,KitchenKing #50,Vadodara,Gujarat,4.7,4

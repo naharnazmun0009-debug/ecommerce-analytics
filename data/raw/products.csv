@@ -1,0 +1,81 @@
+product_id,product_name,category,base_price,cost_price,weight_kg,in_stock
+PRD1001,Wireless Earbuds Pro,Electronics,20180,18139.42,11.75,True
+PRD1002,Smart Watch Series 5,Electronics,31100,27019.79,1.14,True
+PRD1003,Bluetooth Speaker Mini,Electronics,5430,4665.94,1.35,True
+PRD1004,USB-C Hub 7-in-1,Electronics,25360,20395.54,2.32,True
+PRD1005,Laptop Stand Aluminium,Electronics,35810,28193.96,10.43,True
+PRD1006,Mechanical Keyboard RGB,Electronics,53780,49126.87,15.47,True
+PRD1007,Gaming Mouse Wireless,Electronics,10930,9875.35,5.62,True
+PRD1008,Full HD Webcam,Electronics,12810,10742.16,11.54,True
+PRD1009,20000mAh Power Bank,Electronics,31710,28894.45,1.17,True
+PRD1010,27-inch Monitor,Electronics,38540,33149.68,5.72,True
+PRD1011,Cotton Casual T-Shirt,Fashion,2200,1298.1,14.32,True
+PRD1012,Slim Fit Jeans,Fashion,1320,706.35,9.5,True
+PRD1013,Floral Summer Dress,Fashion,3360,1990.51,17.65,True
+PRD1014,Running Shoes Lite,Fashion,2060,1027.06,2.82,True
+PRD1015,Leather Bifold Wallet,Fashion,460,237.52,13.79,True
+PRD1016,Polarized Sunglasses,Fashion,3980,2337.26,12.55,True
+PRD1017,Formal Oxford Shirt,Fashion,2740,1531.0,15.14,False
+PRD1018,Zip-Up Hoodie,Fashion,2290,1184.32,1.19,True
+PRD1019,White Canvas Sneakers,Fashion,3020,1363.17,14.81,True
+PRD1020,Tote Handbag,Fashion,1920,991.24,0.5,True
+PRD1021,Digital Air Fryer 4L,Home & Kitchen,2730,1999.55,1.16,True
+PRD1022,Drip Coffee Maker,Home & Kitchen,2200,1568.29,7.1,True
+PRD1023,Non-stick Kadai Set,Home & Kitchen,1540,1051.24,9.93,True
+PRD1024,Chef Knife 8-inch,Home & Kitchen,11550,7165.65,5.08,True
+PRD1025,Countertop Blender,Home & Kitchen,5310,3278.24,17.24,True
+PRD1026,Electric Rice Cooker 1.8L,Home & Kitchen,2840,2031.19,4.28,True
+PRD1027,2-Slice Toaster,Home & Kitchen,8430,5990.26,0.17,True
+PRD1028,Cordless Vacuum Cleaner,Home & Kitchen,5450,3624.52,17.16,True
+PRD1029,Stainless Dish Rack,Home & Kitchen,7430,4884.19,12.2,True
+PRD1030,Microfibre Bedsheet,Home & Kitchen,12640,8001.18,15.75,True
+PRD1031,Vitamin C Face Serum,Beauty & Health,1210,605.31,1.95,True
+PRD1032,SPF 50 Sunscreen,Beauty & Health,340,198.28,3.84,True
+PRD1033,Argan Oil Shampoo,Beauty & Health,1070,627.94,0.1,True
+PRD1034,Shea Body Lotion,Beauty & Health,450,229.09,0.56,True
+PRD1035,Tinted Lip Balm,Beauty & Health,1790,1007.52,4.62,True
+PRD1036,Niacinamide Face Wash,Beauty & Health,1130,643.3,15.3,False
+PRD1037,Onion Hair Oil,Beauty & Health,1400,670.66,1.64,True
+PRD1038,Retinol Night Cream,Beauty & Health,1080,576.52,14.94,True
+PRD1039,Oud Eau de Parfum,Beauty & Health,240,86.94,9.56,True
+PRD1040,Gel Nail Polish,Beauty & Health,1600,949.18,9.55,False
+PRD1041,6mm Yoga Mat,Sports & Outdoors,7820,5276.03,4.77,True
+PRD1042,Resistance Band Set,Sports & Outdoors,1790,1183.28,9.63,True
+PRD1043,Adjustable Dumbbells 10kg,Sports & Outdoors,3200,2431.53,14.63,False
+PRD1044,BPA-Free Water Bottle,Sports & Outdoors,7730,5062.42,14.75,True
+PRD1045,Running Belt Pouch,Sports & Outdoors,2310,1632.77,6.46,True
+PRD1046,Badminton Racket Pair,Sports & Outdoors,590,442.33,4.74,True
+PRD1047,Anti-slip Cycling Gloves,Sports & Outdoors,8620,6202.08,16.87,False
+PRD1048,Gym Duffle Bag,Sports & Outdoors,8610,6322.89,4.05,True
+PRD1049,Speed Jump Rope,Sports & Outdoors,2050,1564.59,11.27,True
+PRD1050,Smart Fitness Band,Sports & Outdoors,7620,5438.35,11.79,True
+PRD1051,Atomic Habits,Books,180,108.16,16.39,True
+PRD1052,Python Crash Course,Books,670,420.96,3.3,True
+PRD1053,Rich Dad Poor Dad,Books,360,208.76,17.49,True
+PRD1054,The Lean Startup,Books,410,228.77,13.07,True
+PRD1055,Deep Work,Books,210,142.24,16.3,True
+PRD1056,Sapiens,Books,230,132.49,17.65,True
+PRD1057,Zero to One,Books,380,234.73,2.44,True
+PRD1058,Thinking Fast and Slow,Books,830,500.12,9.53,False
+PRD1059,The Psychology of Money,Books,440,250.46,14.89,True
+PRD1060,Clean Code,Books,300,196.82,4.41,True
+PRD1061,LEGO Classic Bricks,Toys & Games,1060,674.37,2.45,True
+PRD1062,Monopoly Board Game,Toys & Games,1370,860.86,10.54,True
+PRD1063,1000-piece Jigsaw Puzzle,Toys & Games,1590,852.96,9.08,True
+PRD1064,RC Racing Car,Toys & Games,1930,1382.38,7.98,True
+PRD1065,Barbie Dreamhouse,Toys & Games,210,117.63,3.19,True
+PRD1066,Uno Card Game,Toys & Games,2590,1576.55,5.94,True
+PRD1067,Iron Man Figure,Toys & Games,2030,1143.19,2.0,True
+PRD1068,Play-Doh 10-Pack,Toys & Games,1020,677.91,13.92,True
+PRD1069,Crayola Colouring Set,Toys & Games,2050,1164.4,16.43,True
+PRD1070,Wooden Train Set,Toys & Games,2220,1373.93,9.27,True
+PRD1071,Ergonomic Office Chair,Furniture,30770,23693.12,8.66,False
+PRD1072,L-Shaped Study Table,Furniture,46200,33195.61,16.97,True
+PRD1073,5-Shelf Bookcase,Furniture,37470,26547.87,15.14,True
+PRD1074,Queen Bed Frame,Furniture,10100,7915.19,1.4,True
+PRD1075,3-Seater Fabric Sofa,Furniture,7070,5299.52,14.13,True
+PRD1076,4-Door Wardrobe,Furniture,12150,9022.37,11.92,True
+PRD1077,Wall-mount TV Unit,Furniture,57680,40656.8,4.03,False
+PRD1078,6-Seater Dining Table,Furniture,27390,21279.59,17.82,True
+PRD1079,Oval Coffee Table,Furniture,12590,9886.57,9.33,True
+PRD1080,Entryway Shoe Rack,Furniture,14730,11816.72,13.03,True
