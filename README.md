@@ -307,6 +307,20 @@ using Power BI Desktop.
 
 ---
 
+## Contribution
+-This project was collaboratively developed by a 2-member team using GitHub for version control and project management.
+
+### Team Contributions
+
+- **Ayesha Nazmun Nahar**
+  - Data cleaning and preprocessing
+  - Exploratory data analysis (EDA)
+  - Dashboard design and documentation
+
+- **Rishu Kumar**
+  - SQL analysis and business queries
+  - Customer segmentation analysis
+  - Business insights and reporting
 # License
 
 This project is for educational and portfolio purposes only.
